@@ -14,7 +14,7 @@ I care about more than making things work. I care about the architecture behind 
 
 Three flagship projects representing my primary engineering interests.
 
-### 📱 [Nomad](#)
+### 📱 [Nomad](https://github.com/raghavendrashivam474/nomad/releases/latest/)
 
 **Mobile Development Environment**
 
@@ -56,7 +56,7 @@ An AI systems project exploring how knowledge representation, retrieval, reasoni
 
 Additional projects that extend my work across creative software and personal computing infrastructure.
 
-### ✍️ [Syaahi](#)
+### ✍️ [Syaahi](https://github.com/raghavendrashivam474/syaahi/releases/latest/)
 
 **A Digital Space for Writing & Expression**
 
